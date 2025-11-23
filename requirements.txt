@@ -1,0 +1,12 @@
+flask
+numpy
+pandas
+scikit-learn
+imbalanced-learn
+joblib
+streamlit
+scipy
+matplotlib
+seaborn
+shap
+cloudpickle
